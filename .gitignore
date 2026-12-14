@@ -1,0 +1,28 @@
+# Python: caché y archivos compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales locales (ej. venv)
+.venv/
+venv/
+env/
+
+# Herramientas de testing y linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Variables de entorno locales (no ignoramos .env.example)
+.env
+.env.local
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales de editores
+*.swp
+*.swo
+.idea/
