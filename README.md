@@ -39,7 +39,7 @@ whoami && python --version && ruff check . && pytest -v
 
 Si todo salió bien debería verse algo así (usuario `vscode`, Python 3.12 y los 7 tests en verde):
 
-![Test Exitoso](docs/Test%20Exitoso.jpg)
+![Test Exitoso](docs/test-exitoso.jpg)
 
 ### Desde la terminal con Docker Compose
 
